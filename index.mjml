@@ -55,7 +55,7 @@
 
     <mj-section background-color="#ffffff">
       <mj-column padding="20px">
-      <mj-image src="images/Trail-Mate-logo.png" 
+      <mj-image src="https://uhmanda.github.io/TrailMate/images/Trail-Mate-logo.png" 
       alt="Trail Mate logo" 
       width="300px" 
       padding="25px"/>
@@ -88,7 +88,7 @@
     </mj-section>
 
     <mj-section
-    background-url="images/camping-1.jpg"
+    background-url="https://uhmanda.github.io/TrailMate/images/camping-1.jpg"
     background-size="cover"
     background-position="center"
     background-repeat="no-repeat"
@@ -108,7 +108,7 @@
     <mj-section padding="5px"></mj-section>
         
     <mj-section
-  background-url="images/leather-background.jpg"
+  background-url="https://uhmanda.github.io/TrailMate/images/leather-background.jpg"
   background-size="cover"
   background-position="center"
   background-repeat="no-repeat"
@@ -136,7 +136,7 @@
 <mj-section padding="5px"></mj-section>
 
 <mj-section
-  background-url="images/camping-2.jpg"
+  background-url="https://uhmanda.github.io/TrailMate/images/camping-2.jpg"
   background-size="cover"
   background-position="center"
   background-repeat="no-repeat"
@@ -167,11 +167,11 @@
 
 <mj-section background-color="#ffffff">
   <mj-column vertical-align="middle">
-    <mj-image src="images/shipping-protection.png" alt="" width="250px" />
+    <mj-image src="https://uhmanda.github.io/TrailMate/images/shipping-protection.png" alt="" width="250px" />
     
   </mj-column>
   <mj-column>
-    <mj-image src="images/vehicle-awning.jpg" alt=""/>
+    <mj-image src="https://uhmanda.github.io/TrailMate/images/vehicle-awning.jpg" alt=""/>
     
   </mj-column>
 </mj-section>
