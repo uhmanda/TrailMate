@@ -1,0 +1,309 @@
+<mjml>
+  <mj-head>
+
+    <!-- Preview text -->
+    <mj-preview>Welcome to Trail Mate — your Black Friday outdoor adventure starts here.</mj-preview>
+
+    <!-- Global styles -->
+    <mj-attributes>
+      <mj-all
+        font-family="Arial, Helvetica, sans-serif" 
+      />
+
+      <mj-text
+        font-size="16px"
+        line-height="22px"
+        padding="0"
+      />
+
+      <mj-button
+        font-size="18px"
+        font-weight="700"
+        border-radius="8px"
+        inner-padding="14px 32px"
+        background-color="#E63946"
+      />
+
+      <mj-image
+        padding="0"
+      />
+
+      <mj-section
+        padding="0"
+      />
+
+      <mj-column
+        padding="0"
+      />
+    </mj-attributes>
+
+    
+
+    <mj-style inline="inline">
+      a {
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+      }
+    </mj-style>
+
+  </mj-head>
+
+  <mj-body background-color="#f4f4f4">
+
+    <mj-section background-color="#ffffff">
+      <mj-column padding="20px">
+      <mj-image src="images/Trail-Mate-logo.png" 
+      alt="Trail Mate logo" 
+      width="300px" 
+      padding="25px"/>
+        <mj-text 
+        font-weight="700" 
+        align="center">
+            Only 5 Days Left | Black Friday Deals End Soon!
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#000000" padding="5px">
+        <mj-column>
+            <mj-text font-size="13px" color="#ffffff" font-weight="700" align="center">
+                FREE SHIPPING
+            </mj-text>
+        </mj-column>
+       
+        <mj-column>
+            <mj-text font-size="13px" color="#ffffff" font-weight="700" align="center">
+                LIMITED TIME OFFER
+            </mj-text>
+        </mj-column>
+        
+        <mj-column>
+            <mj-text font-size="13px" color="#ffffff" font-weight="700" align="center">
+                BLACK FRIDAY DEALS
+            </mj-text>
+        </mj-column>
+    </mj-section>
+
+    <mj-section
+    background-url="images/camping-1.jpg"
+    background-size="cover"
+    background-position="center"
+    background-repeat="no-repeat"
+    padding="80px 20px 445px 20px">
+        <mj-column>
+            <mj-text
+            color="#ffffff"
+            font-size="40px"
+            font-weight="700"
+            align="center"
+            line-height="40px">
+                Explore your next outdoor setup
+            </mj-text>
+        </mj-column>
+    </mj-section>
+
+    <mj-section padding="5px"></mj-section>
+        
+    <mj-section
+  background-url="images/leather-background.jpg"
+  background-size="cover"
+  background-position="center"
+  background-repeat="no-repeat"
+  padding="20px"
+>
+  <mj-column>
+    <mj-text color="#ffffff" align="center" padding-bottom="10px" letter-spacing="1px">
+      Welcome to Trail Mate!
+    </mj-text>
+    <mj-text color="#ffffff" align="center" padding-bottom="10px" letter-spacing="1px">
+      Adventure starts with the right gear.
+    </mj-text>
+    <mj-text color="#ffffff" align="center" padding-bottom="10px" letter-spacing="1px">
+      ✓ Trail-tested essentials
+    </mj-text>
+    <mj-text color="#ffffff" align="center" padding-bottom="10px" letter-spacing="1px">
+      ✓ Exclusive outdoor deals
+    </mj-text>
+    <mj-text color="#ffffff" align="center" letter-spacing="1px">
+      ✓ Inspiration for your next trip
+    </mj-text>
+  </mj-column>
+</mj-section>
+
+<mj-section padding="5px"></mj-section>
+
+<mj-section
+  background-url="images/camping-2.jpg"
+  background-size="cover"
+  background-position="center"
+  background-repeat="no-repeat"
+  padding="50px 20px 455px 20px"
+  >
+    <mj-column>
+        <mj-text 
+        font-size="55px" 
+        color="#ffffff" 
+        align="center" 
+        text-transform="uppercase"
+        font-weight="700">
+            Enjoy <span style="color:#ff0000;">5%</span> off
+        </mj-text>
+    </mj-column>
+</mj-section>
+
+<mj-section background-color="#f4f4f4" padding="5px"></mj-section>
+
+<mj-section background-color="#ffffff" padding="30px">
+  <mj-column>
+    <mj-button
+    href="#">
+      SHOP THE SALE
+    </mj-button>
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff">
+  <mj-column vertical-align="middle">
+    <mj-image src="images/shipping-protection.png" alt="" width="250px" />
+    
+  </mj-column>
+  <mj-column>
+    <mj-image src="images/vehicle-awning.jpg" alt=""/>
+    
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff">
+  <mj-column>
+    <mj-text align="center" font-weight="700">
+      Shipping Protection
+    </mj-text>
+  </mj-column>
+  <mj-column>
+    <mj-text align="center" font-weight="700">
+      Trail Mate 270 Free Standing Awning
+    </mj-text>
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff">
+  <mj-column>
+    <mj-text align="center" padding="10px">
+      Protect your order with Trail Mate Shipping Protection. Add coverage at checkout for extra protection against damage, loss, or theft.
+    </mj-text>
+  </mj-column>
+  <mj-column>
+    <mj-text align="center" padding="10px">
+      Create instant shade on your next adventure with the Trail Mate 270° awning. Designed with durable materials and generous coverage.
+    </mj-text>
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff">
+  <mj-column>
+    <mj-text align="center" padding="5px" font-size="18px">
+      $0.98
+    </mj-text>
+  </mj-column>
+  <mj-column>
+    <mj-text align="center">
+    <span
+    style="
+    text-decoration:line-through;
+    color:#777;
+    font-size:18px;">
+    $799.99
+    </span>
+    <br>
+    <span
+    style="
+    font-size:28px;
+    font-weight:700;
+    color:#E63946;">
+    $599.99
+    </span>
+    </mj-text>
+    </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#ffffff">
+    <mj-column>
+    <mj-button
+    href="#">
+      Shop Now
+    </mj-button>
+  </mj-column>
+  <mj-column>
+    <mj-button
+    href="#">
+      Shop Now
+    </mj-button>
+  </mj-column>
+</mj-section>
+
+<mj-section background-color="#ffffff" padding="30px">
+  <mj-column>
+    <mj-button 
+    width="300px"
+    href="#">
+      Learn More
+    </mj-button>
+  </mj-column>
+</mj-section>
+
+<mj-section 
+background-url="images/leather-background.jpg"
+  background-size="cover"
+  background-position="center"
+  background-repeat="no-repeat"
+  padding="30px">
+  <mj-column>
+    <mj-social
+      icon-size="30px"
+      align="center"
+      mode="horizontal">
+      <mj-social-element
+        name="facebook"
+        href="#"
+        background-color="#000000">
+      </mj-social-element>
+      <mj-social-element
+        name="instagram"
+        href="#"
+        background-color="#000000">        
+      </mj-social-element>
+      <mj-social-element
+        name="snapchat"
+        href="#"
+        background-color="#000000">
+      </mj-social-element>
+      <mj-social-element
+        name="pinterest"
+        href="#"
+        background-color="#000000">
+      </mj-social-element>
+    </mj-social>
+    <mj-text 
+    color="#ffffff"
+    padding-bottom="10px">
+      © TrailMate.com
+    </mj-text>
+    <mj-text
+    padding-bottom="10px">
+      <a href="#">info@TrailMate.com</a>
+    </mj-text>
+    <mj-text 
+    color="#ffffff"
+    padding-bottom="10px">
+      This email was sent to email@brand.email.com because you've subscribed on our site or made a purchase.
+    </mj-text>
+    <mj-text>
+      <a href="#">Edit preferences | </a><a href="#">Unsubscribe</a>
+    </mj-text>
+  </mj-column>
+</mj-section>
+  </mj-body>
+</mjml>
