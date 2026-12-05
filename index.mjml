@@ -255,7 +255,7 @@
 </mj-section>
 
 <mj-section 
-background-url="images/leather-background.jpg"
+background-url="https://uhmanda.github.io/TrailMate/images/leather-background.jpg"
   background-size="cover"
   background-position="center"
   background-repeat="no-repeat"
